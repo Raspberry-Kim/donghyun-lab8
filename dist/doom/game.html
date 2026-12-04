@@ -80,7 +80,7 @@
   window.addEventListener("keydown",function(e){if([9,32,37,38,39,40,113,114,117,120].indexOf(e.keyCode)>=0)e.preventDefault();});
 
   /* 게임패드(닌텐도 배치, 브라우저 표준 배치의 자리 기준). 패드 입력을 키보드 눌림으로 바꿔 캔버스에 넣는다 — 둠 엔진은 키보드만 안다.
-     십자키 ↑↓ = W·S 앞·뒤 · 십자키 ←→ = A·D 옆걸음 · 왼 스틱·오른 스틱 ←→ = ←·→ 돌기(시야 좌우), 왼 스틱 ↑↓ = W·S 앞·뒤
+     십자키 ↑↓ = W·S 앞·뒤 · 십자키 ←→ = A·D 옆으로 이동 · 왼 스틱·오른 스틱 ←→ = ←·→ 돌기(시야 좌우), 왼 스틱 ↑↓ = W·S 앞·뒤
      R1·R2 = Space 쏘기 · L1 = E 문·스위치 · L2 = Shift 달리기
      무기 1~5 · Tab 지도 · Esc 메뉴 · F2·F3 저장·불러오기는 키보드로 한다. A·B·X·Y·−·+·스틱 누름은 쓰지 않는다. */
   var K={W:[87,"KeyW","w"],S:[83,"KeyS","s"],A:[65,"KeyA","a"],D:[68,"KeyD","d"],L:[37,"ArrowLeft","ArrowLeft"],R:[39,"ArrowRight","ArrowRight"],
